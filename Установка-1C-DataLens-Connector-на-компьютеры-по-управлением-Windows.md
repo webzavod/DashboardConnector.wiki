@@ -10,7 +10,7 @@
 В системе должен быть разрешен запуск сценариев - для этого необходимо в консоли PowerShell, запущенной с правами Администратора, выполнить команду:
 
 ```powershell
-Set-Executionpolicy -Scope CurrentUser -ExecutionPolicy UnRestricted`
+Set-Executionpolicy -Scope CurrentUser -ExecutionPolicy UnRestricted
 ```
 
 Установка коннектора должна производится пользователем с правами локального администратора.
