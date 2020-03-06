@@ -1,7 +1,7 @@
 # Установка с использованием контейнеров Docker
 
 ## Получение контейнеров
-Образ контейнера и YML файл можно получить в разделе [Releases](https://github.com/webzavod/1CDataLens/releases). Они находятся в файле 1CDashBoardConnector_XXXX_Docker.zip, где XXXX это номер версии.
+Образ контейнера и YML файл можно получить в разделе [Releases](https://github.com/webzavod/1CDataLens/releases). Они находятся в файле DashBoardConnector_XXXX_Docker.zip, где XXXX это номер версии.
 
 Образ контейнера находится в файле  webzavod_datalens-1c-connector.tar. 
 
