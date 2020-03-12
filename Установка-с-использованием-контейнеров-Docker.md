@@ -73,12 +73,12 @@ curl http://<hostname>:8080
 http://<hostname>:5884/_utils
 ```
 
-, при этом будет показано окно, похожее на скриншот:
+При этом будет показано окно, похожее на скриншот:
 ![image-20191205113220891](https://github.com/webzavod/1CDataLens/blob/master/Docs/images/image-20191205113220891.png)
 
 ```
 http://<hostname>:8080/
 ```
 
-, при этом должно открыться окно 1С коннектора
+При этом должно открыться окно 1С коннектора
 ![image-20191205113432980](https://github.com/webzavod/1CDataLens/blob/master/Docs/images/image-20191205113432980.png)
