@@ -22,7 +22,7 @@ Set-Executionpolicy -Scope CurrentUser -ExecutionPolicy UnRestricted
 | Производитель     | Программное обеспечение                                      |
 | ----------------- | ------------------------------------------------------------ |
 | Apache Foundation | Документо-ориентированная СУБД Apache CouchDB 2.3.1 (https://couchdb.apache.org/) |
-| Microsoft         | Среда выполнения веб приложений .NET Core 2.2.7              |
+| Microsoft         | Среда выполнения веб приложений .NET Core 3.1.2              |
 
 ## Установка **ДашбордКоннектор**
 
